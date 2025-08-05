@@ -1,0 +1,127 @@
+
+import React from 'react';
+import Navbar from '../component/Navbar';
+import HeroSection from '../component/HeroSection';
+import TokenProgress from '../component/TokenProgress';
+import PlatformSection from '../component/PlatformSection';
+import EcosystemSection from '../component/EcosystemSection';
+import OurProducts from '../component/OurProducts';
+import RecentEvents from '../component/RecentEvents';
+import FaqSection from '../component/FaqSection';
+import Footer from '../component/Footer';
+import Slider from '../component/Slider';
+import Featured from '../component/Featured';
+import Choose from '../component/Choose';
+import ProjectPlan from '../component/ProjectPlan';
+import ICOTokenSale from '../component/ICOTokenSale';
+import ListedOnSection from '../component/ListedOnSection';
+import Overview from '../component/Overview';
+import EventsSection from '../component/EventsSection';
+import TokenomicsTabs from '../component/TokenomicsSection';
+
+import slider1 from '../assets/slider1.png'
+import slider2 from '../assets/slider2.png'
+import slider3 from '../assets/slider3.png'
+import slider4 from '../assets/slider4.png'
+import slider5 from '../assets/slider5.png'
+
+
+const Landing = () => {
+  const sliderData1 = [
+    { id: 1, image: slider1 },
+    { id: 2, image: slider2 },
+    { id: 3, image: slider3 },
+    { id: 4, image: slider4 },
+    { id: 5, image: slider5 },
+    { id: 1, image: slider1 },
+    { id: 2, image: slider2 },
+    { id: 3, image: slider3 },
+    { id: 4, image: slider4 },
+    { id: 5, image: slider5 },
+  ]
+ 
+  
+  return (
+    <div className="bg-bg_color text-text_color scroll-smooth">
+      <div className="p-4">
+        <Navbar />
+      </div>
+
+      <div id="home">
+        <HeroSection />
+      </div>
+
+
+
+      <div id="platform">
+        <PlatformSection />
+      </div>
+
+      <Slider data={sliderData1} direction="left" />
+     
+     
+
+      <Overview />
+
+      <ListedOnSection />
+
+      <div id="ecosystem">
+        <EcosystemSection />
+      </div>
+
+      <div id="products">
+        <OurProducts />
+      </div>
+
+      <div id="roadmap">
+        <ProjectPlan />
+      </div>
+
+      <div id="tokenomics">
+        <TokenomicsTabs />
+      </div>
+
+      <div id="events">
+        <EventsSection />
+      </div>
+
+
+      <Choose />
+
+      {/* <div id="project-plan">
+        <ProjectPlan />
+      </div> */}
+
+
+
+
+
+      <ICOTokenSale />
+
+      <Featured   />
+
+
+      {/* <div id="recent-events">
+        <RecentEvents />
+      </div> */}
+
+      <div id="faq">
+        <FaqSection />
+      </div>
+
+      <div id="blogs">
+        {/* Add your Blogs Section here or placeholder */}
+        <div className="text-center py-10">Blogs Section Placeholder</div>
+      </div>
+
+      <div id="mr-mint-backchain">
+        {/* Add Mr Mint Backchain section here */}
+        <div className="text-center py-10">Mr Mint Backchain Section Placeholder</div>
+      </div>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default Landing;
