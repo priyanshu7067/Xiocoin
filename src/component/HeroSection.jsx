@@ -34,11 +34,11 @@ const HeroSection = () => {
 
       <div className="relative bg-cover bg-center py-5  lg:h-screen bg-no-repeat overflow-hidden z-10">
         {/* Large Background Coin */}
-        <div className="absolute bottom-0 right-0 overflow-hidden pointer-events-none">
+        <div className="absolute bottom-0 right-0 overflow-hidden pointer-events-none ">
           <img
             src={updatecoin}
             alt="Coin"
-            className=" hidden lg:block  w-11/12 max-w-none md:max-w-7xl lg:max-w-none"
+            className=" hidden lg:block  w-11/12 max-w-none md:max-w-7xl lg:max-w-none "
             style={{
               transform: "translate(20%, 20%)",
               maxWidth: "1217px",
@@ -56,7 +56,7 @@ const HeroSection = () => {
                 <Liveprogresbar />
               </div>
               {/* Main Heading */}
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl lg:bottom-20 relative font-bold z-0 mt-5">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl  lg:bottom-20 ml-20 relative font-bold z-0 mt-5">
                 Your Digital{" "}
                 <span className="bg-gradient-to-r from-[#5E2FF4] to-[#F907FC] bg-clip-text text-transparent">
                   Sandbox in the
